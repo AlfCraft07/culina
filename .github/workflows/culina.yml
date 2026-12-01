@@ -202,7 +202,7 @@ on:
 
 jobs:
   build:
-    name: ROManitatem aedifica
+    name: ROManitatis productorem aedifica
     runs-on: ubuntu-22.04
 
     steps:
@@ -307,9 +307,7 @@ jobs:
 
           if [ -n "$STOCK_DEVICE" ] && [ "$STOCK_DEVICE" != "None" ]; then
               find "$FIRM_DIR" -mindepth 1 -maxdepth 1 \
-              ! -name 'product.img' \
-              ! -name 'system.img' \
-              ! -name 'system_ext.img' \
+              ! -name 'vendor.img' \
               -exec rm -rf {} +
           fi
 
