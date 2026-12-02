@@ -1306,7 +1306,7 @@ FIX_VNDK() {
             echo "- $VNDK_ZIP found"
         else
             echo "- $VNDK_ZIP not found"
-            exit 1
+            # exit 1
         fi
 
         if curl -fsSL --connect-timeout 5 https://www.google.com >/dev/null; then
